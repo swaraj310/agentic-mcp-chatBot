@@ -1,0 +1,30 @@
+{
+    "id": "566e6b65-a2af-44f0-953f-33f4138bc542",
+    "title": "Hi",
+    "messages": [
+        {
+            "role": "user",
+            "content": "Hi"
+        },
+        {
+            "role": "assistant",
+            "content": "Hello. Is there something I can help you with, or would you like to add a new expense or list down existing expenses from the tracker?"
+        },
+        {
+            "role": "user",
+            "content": "what tools you have"
+        },
+        {
+            "role": "assistant",
+            "content": "I have access to the following tools:\n\n1. **add_expense**: Add new expense to tracker\n2. **list_expenses**: List down expenses from tracker\n3. **update_expense**: Update an existing expense by ID\n4. **summarize**: Return expense totals by category between two dates\n5. **execute_manim_code**: Execute the Manim code\n6. **cleanup_manim_temp_dir**: Clean up the specified Manim temporary directory after execution\n\nLet me know if you'd like to use any of these tools."
+        },
+        {
+            "role": "user",
+            "content": "what is my name"
+        },
+        {
+            "role": "assistant",
+            "content": "I don't have any information about your name. Our conversation just started, and I don't have any prior knowledge about you. If you'd like to share your name, I'd be happy to chat with you!"
+        }
+    ]
+}
